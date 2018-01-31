@@ -22,6 +22,6 @@ Physical Disk performance counters
 |Disk Read Bytes/sec|rkB/s|system.io.rkB_s|
 |Disk Reads/sec|r/s|system.io.r_s|
 |Disk Transfers/sec|||
-|Disk Write Bytes/sec|wkB/s|system.io.wrqm_s|
+|Disk Write Bytes/sec|wkB/s|system.io.wkB_s|
 |Disk Writes/sec|w/s|system.io.w_s|
 |Split IO/Sec|||
