@@ -12,6 +12,7 @@ Physical Disk performance counters
 |Avg. Disk Bytes/Transfer|||
 |Avg. Disk Bytes/Write|||
 |Avg. Disk Queue Length|avgqu-sz|system.io.avgqu-sz|
+|Avg. Disk Read Queue Length|||
 |Avg. Disk sec/Read|||
 |Avg. Disk sec/Transfer|svctm|system.io.svctm|
 |Avg. Disk sec/Write|||
