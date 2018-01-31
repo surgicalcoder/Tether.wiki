@@ -5,24 +5,22 @@ Physical Disk performance counters
 | Performance Counter Name  | V1 Metric Name | V2 Metric Name  |
 |---|---|---|
 |% Disk Read Time|||
-|% Disk Time|%util||
+|% Disk Time|%util|system.io.util|
 |% Disk Write Time|||
 |% Idle Time|||
 |Avg. Disk Bytes/Read|||
 |Avg. Disk Bytes/Transfer|||
 |Avg. Disk Bytes/Write|||
-|Avg. Disk Queue Length|avgqu-sz||
+|Avg. Disk Queue Length|avgqu-sz|system.io.avgqu-sz|
 |Avg. Disk sec/Read|||
-|Avg. Disk sec/Transfer|svctm||
+|Avg. Disk sec/Transfer|svctm|system.io.svctm|
 |Avg. Disk sec/Write|||
 |Avg. Disk Write Queue Length|||
 |Current Disk Queue Length|||
-|Disk Bytes/sec|rkB/s||
-|Disk Read Bytes/sec|||
-|Disk Reads/sec|r/s||
+|Disk Bytes/sec|||
+|Disk Read Bytes/sec|rkB/s|system.io.rkB_s|
+|Disk Reads/sec|r/s|system.io.r_s|
 |Disk Transfers/sec|||
-|Disk Write Bytes/sec|wkB/s||
-|Disk Writes/sec|w/s||
+|Disk Write Bytes/sec|wkB/s|system.io.wrqm_s|
+|Disk Writes/sec|w/s|system.io.w_s|
 |Split IO/Sec|||
-
-
